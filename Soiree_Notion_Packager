@@ -1,0 +1,409 @@
+{
+  "name": "Soiree_Notion_Packager",
+  "nodes": [
+    {
+      "id": "manual",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [ -240, 0 ],
+      "parameters": {}
+    },
+    {
+      "id": "args",
+      "name": "SET • Inputs",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [ -20, 0 ],
+      "parameters": {
+        "keepOnlySet": true,
+        "values": {
+          "string": [
+            { "name": "PARENT_PAGE_ID", "value": "REPLACE_WITH_NOTION_PARENT_PAGE_ID" },
+            { "name": "CONTENT_DB_ID",  "value": "REPLACE_WITH_NOTION_DB_ID" },
+            { "name": "seo_report_title", "value": "Soirée SEO Opportunity Brief (v1)" },
+            { "name": "seo_report_md", "value": "# Soirée Hospitality — Chicago SEO Opportunity Brief (v1)\n\n## Executive summary (TL;DR)\n- Focus pillars: Rooftop Dining, Private/Occasion Dining, Michelin/Tasting, Cocktail & Speakeasy, Neighborhood Guides.\n- Quick wins: 15–35 KD queries with local/intent modifiers (e.g., “private dining room chicago,” “date night restaurants chicago,” “rooftop brunch chicago”).\n- Structure: 2 pillar pages + 6 cluster posts in 30 days; add LocalBusiness/Restaurant schema; strengthen GBP + local backlinks.\n\n## Priority keyword short list (starter set)\n- chicago private dining | chicago date night restaurants | rooftop dining chicago  \n- michelin star restaurants chicago | tasting menu chicago  \n- best restaurants chicago 2025 | fulton market restaurants | west loop restaurants  \n- chicago cocktail bars | speakeasy chicago | rooftop brunch chicago\n\n## Competitor landscape (reference set)\nChoose Chicago / Eater Chicago / TimeOut Chicago / Thrillist Chicago / Michelin Guide Chicago\n\n## On-page audit checklist\n- Titles/H1s unique; H2s cover sub-intents (price, ambiance, dress code, booking)\n- Internal links: city → neighborhood → category → venue\n- Schema: LocalBusiness/Restaurant + Breadcrumb + FAQ\n- Media alts include entity; sticky “Book/Enquire” CTA; GBP hygiene\n\n## Backlinks & citations (30–60 days)\nLocal media, hotel concierge lists, event calendars, lifestyle magazines, associations.\n\n## 90-day plan\n- **Month 1**: Rooftop pillar + Private/Occasion pillar + 6 clusters; schema; internal links; GBP\n- **Month 2**: Cocktails pillar + Neighborhood guides; 10–12 local backlinks\n- **Month 3**: Michelin/Tasting pillar; seasonal posts; expand private events landing\n" }
+          ],
+          "fixedCollection": [
+            {
+              "name": "rows",
+              "values": [
+                {
+                  "name": "content_rows",
+                  "values": [
+                    {
+                      "item": [
+                        { "name": "Title", "value": "The Ultimate Guide to Rooftop Dining in Chicago (2025)" },
+                        { "name": "Keyword", "value": "rooftop dining chicago" },
+                        { "name": "Pillar", "value": "Rooftop Dining" },
+                        { "name": "Cluster", "value": "Views & Vibes" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Pillar/Guide" },
+                        { "name": "WordCount", "value": 1800 },
+                        { "name": "CTA", "value": "Book your rooftop dinner" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "12 Date-Night Restaurants in Chicago That Actually Feel Special" },
+                        { "name": "Keyword", "value": "chicago date night restaurants" },
+                        { "name": "Pillar", "value": "Occasions" },
+                        { "name": "Cluster", "value": "Date Night" },
+                        { "name": "Intent", "value": "MOFU" },
+                        { "name": "Format", "value": "Listicle" },
+                        { "name": "WordCount", "value": 1400 },
+                        { "name": "CTA", "value": "Reserve a table via Soirée" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Chicago Private Dining Rooms for Birthdays & Anniversaries" },
+                        { "name": "Keyword", "value": "chicago private dining" },
+                        { "name": "Pillar", "value": "Occasions" },
+                        { "name": "Cluster", "value": "Private & Celebrations" },
+                        { "name": "Intent", "value": "BOFU" },
+                        { "name": "Format", "value": "Landing + List" },
+                        { "name": "WordCount", "value": 1500 },
+                        { "name": "CTA", "value": "Enquire about private events" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Tasting Menus & Michelin Moments in Chicago" },
+                        { "name": "Keyword", "value": "tasting menu chicago" },
+                        { "name": "Pillar", "value": "Michelin & Tasting" },
+                        { "name": "Cluster", "value": "Chef’s Menus" },
+                        { "name": "Intent", "value": "MOFU" },
+                        { "name": "Format", "value": "Guide" },
+                        { "name": "WordCount", "value": 1600 },
+                        { "name": "CTA", "value": "Book tasting menu" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Best Cocktail Bars & Speakeasies in Chicago" },
+                        { "name": "Keyword", "value": "speakeasy chicago" },
+                        { "name": "Pillar", "value": "Bars & Cocktails" },
+                        { "name": "Cluster", "value": "Speakeasies" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Guide" },
+                        { "name": "WordCount", "value": 1600 },
+                        { "name": "CTA", "value": "Plan a cocktail evening" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Where to Eat in the West Loop Right Now" },
+                        { "name": "Keyword", "value": "west loop restaurants" },
+                        { "name": "Pillar", "value": "Neighborhood Guides" },
+                        { "name": "Cluster", "value": "West Loop" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Guide" },
+                        { "name": "WordCount", "value": 1500 },
+                        { "name": "CTA", "value": "Reserve via Soirée" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Fulton Market Restaurants: Editor’s Picks" },
+                        { "name": "Keyword", "value": "fulton market restaurants" },
+                        { "name": "Pillar", "value": "Neighborhood Guides" },
+                        { "name": "Cluster", "value": "Fulton Market" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Guide" },
+                        { "name": "WordCount", "value": 1400 },
+                        { "name": "CTA", "value": "Book a table" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Chicago Rooftop Brunch Spots (Spring–Fall)" },
+                        { "name": "Keyword", "value": "rooftop brunch chicago" },
+                        { "name": "Pillar", "value": "Rooftop Dining" },
+                        { "name": "Cluster", "value": "Brunch" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Seasonal" },
+                        { "name": "WordCount", "value": 1200 },
+                        { "name": "CTA", "value": "Book weekend brunch" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Best Restaurants in Chicago 2025 (Quarterly Update)" },
+                        { "name": "Keyword", "value": "best restaurants chicago 2025" },
+                        { "name": "Pillar", "value": "Best Of" },
+                        { "name": "Cluster", "value": "Editors’ List" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Evergreen Roundup" },
+                        { "name": "WordCount", "value": 1800 },
+                        { "name": "CTA", "value": "Explore & book" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Private Event Packages: Pricing, Capacity, Menus" },
+                        { "name": "Keyword", "value": "chicago private dining" },
+                        { "name": "Pillar", "value": "Occasions" },
+                        { "name": "Cluster", "value": "Private & Celebrations" },
+                        { "name": "Intent", "value": "BOFU" },
+                        { "name": "Format", "value": "Landing" },
+                        { "name": "WordCount", "value": 1000 },
+                        { "name": "CTA", "value": "Enquire now" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "River North Date-Night Map (Interactive)" },
+                        { "name": "Keyword", "value": "date night restaurants chicago" },
+                        { "name": "Pillar", "value": "Occasions" },
+                        { "name": "Cluster", "value": "Date Night" },
+                        { "name": "Intent", "value": "MOFU" },
+                        { "name": "Format", "value": "Map + Short Copy" },
+                        { "name": "WordCount", "value": 700 },
+                        { "name": "CTA", "value": "Reserve" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "Title", "value": "Rooftop Season Opener: 7 Venues with Skyline Views" },
+                        { "name": "Keyword", "value": "rooftop dining chicago" },
+                        { "name": "Pillar", "value": "Rooftop Dining" },
+                        { "name": "Cluster", "value": "Seasonal" },
+                        { "name": "Intent", "value": "TOFU" },
+                        { "name": "Format", "value": "Listicle" },
+                        { "name": "WordCount", "value": 1100 },
+                        { "name": "CTA", "value": "Book rooftop" }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "options": { "dotNotation": false }
+            },
+            {
+              "name": "rows",
+              "values": [
+                {
+                  "name": "ig_posts",
+                  "values": [
+                    {
+                      "item": [
+                        { "name": "title", "value": "IG – Rooftop Dining Vibes 🌃" },
+                        { "name": "body", "value": "Slides:\\n1) Rooftop cover: “Rooftop Dining in Chicago — Skyline Nights”\\n2) Golden hour cocktails\\n3) Dish close-up: chef-driven menus\\n4) CTA: Save for date night • Book via Soirée\\n\\nCaption:\\nChicago from above hits different. Save this for date night ✨\\n#ChicagoRooftop #ChicagoEats #DateNightChicago" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "title", "value": "IG – Private Dining, Done Right" },
+                        { "name": "body", "value": "Slides:\\n1) Elegant room reveal\\n2) Table setup\\n3) Dessert\\n4) Champagne clink\\n\\nCaption:\\nPlanning a birthday, proposal, or team dinner? Beautiful private rooms—capacity, menus, and minimums, handled. DM “PRIVATE” for options.\\n#ChicagoPrivateDining #AnniversaryDinner #SoireeChicago" }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "title", "value": "IG – Chicago Speakeasy Trail" },
+                        { "name": "body", "value": "Slides:\\n1) Moody bar\\n2) Signature cocktail\\n3) Tucked-away door\\n4) Group cheers\\n\\nCaption:\\nLow lights. High craft. Here’s your speakeasy trail for the weekend—start classic, end with a surprise pour. Comment “MAP” for the route.\\n#ChicagoCocktails #SpeakeasyChicago #NightOut" }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "options": { "dotNotation": false }
+            },
+            {
+              "name": "rows",
+              "values": [
+                {
+                  "name": "ig_reels",
+                  "values": [
+                    {
+                      "item": [
+                        { "name": "title", "value": "Reel – 3 Date-Night Spots in 9s" },
+                        { "name": "body", "value": "Shots (3×3s): Exterior → plating → clink\\nOn-screen: “3 Chicago Date-Night Spots” / “Book via Soirée”\\nHook: Blink and you’ll miss the best tables.\\nCTA: Save + DM “DATE”.\\nAudio: chill hop / jazz-hop." }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "title", "value": "Reel – Private Dining in 15s" },
+                        { "name": "body", "value": "Sequence: Room reveal (3s) → menu highlights (4s) → capacity overlay (4s) → enquiry CTA (4s)\\nOn-screen: “Birthdays • Anniversaries • Teams” → “Tap to Enquire”\\nCaption: Your people, one perfect room. DM “EVENT”." }
+                      ]
+                    },
+                    {
+                      "item": [
+                        { "name": "title", "value": "Reel – Rooftop Brunch POV" },
+                        { "name": "body", "value": "Sequence: Elevator → rooftop view → coffee pour → dish → friends laugh\\nOn-screen: “Rooftop Brunch Season”\\nCaption: Sunshine, skyline, and a table waiting. Comment “BRUNCH”." }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "options": { "dotNotation": false }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "create_report",
+      "name": "Notion • Create SEO Brief Page",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.3,
+      "position": [ 220, -120 ],
+      "credentials": { "notionApi": { "id": "REPLACE_AT_RUNTIME" } },
+      "parameters": {
+        "operation": "createPage",
+        "parentId": "={{$json[\"PARENT_PAGE_ID\"]}}",
+        "simple": false,
+        "properties": {
+          "title": [
+            {
+              "text": {
+                "content": "={{$json[\"seo_report_title\"]}}"
+              }
+            }
+          ]
+        },
+        "blocksUi": {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "paragraph": {
+                "text": [
+                  { "type": "text", "text": { "content": "={{$json[\"seo_report_md\"]}}" } }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "explode_rows",
+      "name": "Function • Expand Content Rows",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [ 220, 80 ],
+      "parameters": {
+        "functionCode": "const rows = $json.content_rows || [];\nreturn rows.map(r => {\n  const o = {};\n  for (const it of (r.item||[])) o[it.name]=it.value;\n  return { json: o };\n});"
+      }
+    },
+    {
+      "id": "create_content_pages",
+      "name": "Notion • Upsert Content Plan",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.3,
+      "position": [ 500, 80 ],
+      "credentials": { "notionApi": { "id": "REPLACE_AT_RUNTIME" } },
+      "parameters": {
+        "operation": "createPage",
+        "parentId": "={{$json[\"CONTENT_DB_ID\"]}}",
+        "resource": "databasePage",
+        "simple": false,
+        "propertiesUi": {
+          "propertyValues": [
+            { "key": "Title", "title": [ { "text": { "content": "={{$json[\"Title\"]}}" } } ] },
+            { "key": "Keyword", "rich_text": [ { "text": { "content": "={{$json[\"Keyword\"]}}" } } ] },
+            { "key": "Pillar", "select": { "name": "={{$json[\"Pillar\"]}}" } },
+            { "key": "Cluster", "select": { "name": "={{$json[\"Cluster\"]}}" } },
+            { "key": "Intent", "select": { "name": "={{$json[\"Intent\"]}}" } },
+            { "key": "Format", "select": { "name": "={{$json[\"Format\"]}}" } },
+            { "key": "Est. Word Count", "number": "={{$json[\"WordCount\"]}}" },
+            { "key": "CTA", "rich_text": [ { "text": { "content": "={{$json[\"CTA\"]}}" } } ] },
+            { "key": "Status", "select": { "name": "Briefing" } }
+          ]
+        }
+      }
+    },
+    {
+      "id": "explode_ig_posts",
+      "name": "Function • Expand IG Posts",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [ 220, 250 ],
+      "parameters": {
+        "functionCode": "const rows = $json.ig_posts || [];\nreturn rows.map(r => {\n  const o = {};\n  for (const it of (r.item||[])) o[it.name]=it.value;\n  return { json: o };\n});"
+      }
+    },
+    {
+      "id": "create_ig_post_pages",
+      "name": "Notion • Create IG Post Pages",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.3,
+      "position": [ 500, 250 ],
+      "credentials": { "notionApi": { "id": "REPLACE_AT_RUNTIME" } },
+      "parameters": {
+        "operation": "createPage",
+        "parentId": "={{$json[\"PARENT_PAGE_ID\"]}}",
+        "simple": false,
+        "properties": {
+          "title": [
+            { "text": { "content": "={{$json[\"title\"]}}" } }
+          ]
+        },
+        "blocksUi": {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "paragraph": {
+                "text": [ { "type": "text", "text": { "content": "={{$json[\"body\"]}}" } } ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "explode_ig_reels",
+      "name": "Function • Expand IG Reels",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [ 220, 400 ],
+      "parameters": {
+        "functionCode": "const rows = $json.ig_reels || [];\nreturn rows.map(r => {\n  const o = {};\n  for (const it of (r.item||[])) o[it.name]=it.value;\n  return { json: o };\n});"
+      }
+    },
+    {
+      "id": "create_ig_reel_pages",
+      "name": "Notion • Create IG Reel Pages",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 2.3,
+      "position": [ 500, 400 ],
+      "credentials": { "notionApi": { "id": "REPLACE_AT_RUNTIME" } },
+      "parameters": {
+        "operation": "createPage",
+        "parentId": "={{$json[\"PARENT_PAGE_ID\"]}}",
+        "simple": false,
+        "properties": {
+          "title": [
+            { "text": { "content": "={{$json[\"title\"]}}" } }
+          ]
+        },
+        "blocksUi": {
+          "blocks": [
+            {
+              "type": "paragraph",
+              "paragraph": {
+                "text": [ { "type": "text", "text": { "content": "={{$json[\"body\"]}}" } } ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [ [ { "node": "SET • Inputs", "type": "main", "index": 0 } ] ] },
+    "SET • Inputs": {
+      "main": [
+        [
+          { "node": "Notion • Create SEO Brief Page", "type": "main", "index": 0 },
+          { "node": "Function • Expand Content Rows", "type": "main", "index": 0 },
+          { "node": "Function • Expand IG Posts", "type": "main", "index": 0 },
+          { "node": "Function • Expand IG Reels", "type": "main", "index": 0 }
+        ]
+      ]
+    },
+    "Function • Expand Content Rows": { "main": [ [ { "node": "Notion • Upsert Content Plan", "type": "main", "index": 0 } ] ] },
+    "Function • Expand IG Posts": { "main": [ [ { "node": "Notion • Create IG Post Pages", "type": "main", "index": 0 } ] ] },
+    "Function • Expand IG Reels": { "main": [ [ { "node": "Notion • Create IG Reel Pages", "type": "main", "index": 0 } ] ] }
+  }
+}
